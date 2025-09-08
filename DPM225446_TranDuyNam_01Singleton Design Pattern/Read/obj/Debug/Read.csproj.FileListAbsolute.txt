@@ -1,0 +1,7 @@
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\Read\bin\Debug\Read.exe.config
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\Read\bin\Debug\Read.exe
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\Read\bin\Debug\Read.pdb
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\Read\obj\Debug\Read.csproj.AssemblyReference.cache
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\Read\obj\Debug\Read.csproj.CoreCompileInputs.cache
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\Read\obj\Debug\Read.exe
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\Read\obj\Debug\Read.pdb

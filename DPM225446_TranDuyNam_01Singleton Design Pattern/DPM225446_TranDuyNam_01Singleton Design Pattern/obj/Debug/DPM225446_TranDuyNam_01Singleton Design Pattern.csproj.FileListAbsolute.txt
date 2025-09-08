@@ -1,0 +1,7 @@
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\DPM225446_TranDuyNam_01Singleton Design Pattern\obj\Debug\DPM225446_TranDuyNam_01Singleton Design Pattern.csproj.AssemblyReference.cache
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\DPM225446_TranDuyNam_01Singleton Design Pattern\obj\Debug\DPM225446_TranDuyNam_01Singleton Design Pattern.csproj.CoreCompileInputs.cache
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\DPM225446_TranDuyNam_01Singleton Design Pattern\bin\Debug\DPM225446_TranDuyNam_01Singleton Design Pattern.exe.config
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\DPM225446_TranDuyNam_01Singleton Design Pattern\bin\Debug\DPM225446_TranDuyNam_01Singleton Design Pattern.exe
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\DPM225446_TranDuyNam_01Singleton Design Pattern\bin\Debug\DPM225446_TranDuyNam_01Singleton Design Pattern.pdb
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\DPM225446_TranDuyNam_01Singleton Design Pattern\obj\Debug\DPM225446_TranDuyNam_01Singleton Design Pattern.exe
+Z:\DpM225446-TranDuyNam\DPM225446_TranDuyNam_01Singleton Design Pattern\DPM225446_TranDuyNam_01Singleton Design Pattern\obj\Debug\DPM225446_TranDuyNam_01Singleton Design Pattern.pdb
